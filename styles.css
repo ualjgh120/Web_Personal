@@ -362,7 +362,7 @@ body.dark .nav-wrap {
 
   color: var(--ink-soft);
 
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -410,17 +410,7 @@ h1 em {
 
   font-style: normal;
 
-  background:
-    linear-gradient(
-      100deg,
-      #2563eb,
-      #0ea5e9
-    );
-
-  -webkit-background-clip: text;
-  background-clip: text;
-
-  color: transparent;
+  color: var(--blue);
 }
 
 .hero-role {
@@ -1036,13 +1026,13 @@ body.dark .btn-primary {
 
   color: var(--muted);
 
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .tag {
   color: var(--blue);
 
-  font-size: 9px;
+  font-size: 11px;
 
   text-transform: uppercase;
 }
@@ -1239,7 +1229,7 @@ body.dark .btn-primary {
 .project-meta {
   color: var(--cyan);
 
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .project h3 {
@@ -1294,7 +1284,7 @@ body.dark .btn-primary {
 
   color: #c7cad4;
 
-  font-size: 8px;
+  font-size: 11px;
 }
 
 .project-note {
@@ -1302,7 +1292,7 @@ body.dark .btn-primary {
 
   color: #777d8e;
 
-  font-size: 8px;
+  font-size: 11px;
 }
 
 
@@ -1391,14 +1381,13 @@ body.dark .btn-primary {
 .cv-card {
   display: grid;
 
-  grid-template-columns:
-    38px
-    1fr
-    28px;
+  grid-template-columns: 1fr;
 
   grid-template-rows:
     auto
     auto;
+
+  row-gap: 4px;
 
   column-gap: 14px;
 
@@ -1439,7 +1428,7 @@ body.dark .btn-primary {
 }
 
 .cv-card strong {
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .cv-card small {
@@ -1623,7 +1612,7 @@ body.dark .btn-primary {
 
   gap: 20px;
 
-  font-size: 8px;
+  font-size: 11px;
 
   text-transform: uppercase;
 }
@@ -1958,7 +1947,7 @@ body.dark .btn-primary {
 
   .eyebrow {
     padding: 6px 9px;
-    font-size: 8px;
+    font-size: 11px;
   }
 
   h1 {
@@ -2038,7 +2027,7 @@ body.dark .btn-primary {
   .hero-photo-info {
     width: min(340px, 88vw);
 
-    font-size: 8px;
+    font-size: 11px;
   }
 
 
@@ -2208,7 +2197,7 @@ body.dark .btn-primary {
   }
 
   .project-number {
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .chips {
@@ -2251,10 +2240,7 @@ body.dark .btn-primary {
   }
 
   .cv-card {
-    grid-template-columns:
-      29px
-      1fr
-      24px;
+    grid-template-columns: 1fr;
 
     padding: 15px;
   }
@@ -2264,7 +2250,7 @@ body.dark .btn-primary {
   }
 
   .cv-card small {
-    font-size: 10px;
+    font-size: 11px;
   }
 
 

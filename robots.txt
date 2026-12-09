@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ualjgh120.github.io/Web_Personal/sitemap.xml
