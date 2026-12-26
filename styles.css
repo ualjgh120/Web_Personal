@@ -18,7 +18,7 @@
 
   --ink: #151722;
   --ink-soft: #555b6e;
-  --muted: #8a90a1;
+  --muted: #626879;
 
   --dark: #151722;
   --dark-soft: #202332;
@@ -93,7 +93,7 @@ body.dark {
 
   --ink: #f5f6fb;
   --ink-soft: #b4b8c7;
-  --muted: #777d90;
+  --muted: #9298aa;
 
   --dark: #f5f6fb;
   --dark-soft: #d8dbea;
@@ -699,7 +699,7 @@ body.dark .btn-primary {
 
   margin-top: 20px;
 
-  color: #777d90;
+  color: #9298aa;
 
   font:
     9px
@@ -1106,7 +1106,7 @@ body.dark .btn-primary {
 }
 
 .dark-section .section-label {
-  color: #777d90;
+  color: #9298aa;
 }
 
 .projects-grid {
@@ -1290,7 +1290,7 @@ body.dark .btn-primary {
 .project-note {
   margin-top: 16px;
 
-  color: #777d8e;
+  color: #9298aa;
 
   font-size: 12px;
 }
@@ -2113,7 +2113,7 @@ body.dark .btn-primary {
   }
 
   .stats span {
-    font-size: 7px;
+    font-size: 11px;
   }
 
 
@@ -2209,7 +2209,7 @@ body.dark .btn-primary {
       5px
       8px;
 
-    font-size: 7px;
+    font-size: 11px;
   }
 
 
@@ -2301,7 +2301,7 @@ body.dark .btn-primary {
 
     gap: 7px;
 
-    font-size: 7px;
+    font-size: 11px;
   }
 
 
@@ -2449,4 +2449,33 @@ body.dark .btn-primary {
 
 .project-link:hover {
   opacity: 0.75;
+}
+
+/* Etiquetas de proyectos: legibles en móvil y separadas del texto */
+.project .chips {
+  margin-top: 14px;
+}
+
+.project .chips span {
+  font-size: 11px;
+}
+
+/* La tarjeta crece con su contenido, sin cortar los enlaces */
+.projects-grid {
+  grid-auto-rows: auto;
+}
+
+.projects-grid .project {
+  height: auto;
+}
+
+/* Contraste de las etiquetas en el tema oscuro */
+body.dark .tag {
+  color: var(--violet);
+}
+
+/* Contraste de los textos de contacto sobre el azul */
+.contact-section .section-label,
+.contact-section .contact-inner > p {
+  color: #ffffff;
 }
