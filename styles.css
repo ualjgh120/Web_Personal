@@ -214,7 +214,7 @@ body.dark .nav-wrap {
 .brand {
   font-size: 20px;
   font-weight: 850;
-  letter-spacing: -0.06em;
+  letter-spacing: -0.045em;
 }
 
 .brand span {
@@ -371,21 +371,6 @@ body.dark .eyebrow {
   background: rgba(255, 255, 255, 0.025);
 }
 
-.pulse {
-  width: 7px;
-  height: 7px;
-
-  flex: 0 0 7px;
-
-  border-radius: 50%;
-
-  background: #52d68a;
-
-  box-shadow:
-    0 0 0 5px rgba(82, 214, 138, 0.12),
-    0 0 20px rgba(82, 214, 138, 0.35);
-}
-
 h1 {
   max-width: 920px;
 
@@ -399,7 +384,7 @@ h1 {
     );
 
   line-height: 0.86;
-  letter-spacing: -0.085em;
+  letter-spacing: -0.045em;
   font-weight: 850;
 }
 
@@ -486,7 +471,7 @@ h1 em {
   color: white;
 
   box-shadow:
-    0 10px 25px rgba(37, 99, 235, 0.18);
+    0 10px 25px rgba(21, 23, 34, 0.18);
 }
 
 .btn-primary:hover {
@@ -494,7 +479,7 @@ h1 em {
   border-color: var(--blue-dark);
 
   box-shadow:
-    0 15px 35px rgba(37, 99, 235, 0.25);
+    0 15px 35px rgba(21, 23, 34, 0.18);
 }
 
 body.dark .btn-primary {
@@ -561,30 +546,6 @@ body.dark .btn-primary {
   isolation: isolate;
 }
 
-.hero-photo-glow {
-  position: absolute;
-
-  width: 430px;
-  height: 430px;
-
-  border-radius: 50%;
-
-  background:
-    radial-gradient(
-      circle,
-      rgba(37, 99, 235, 0.34),
-      rgba(14, 165, 233, 0.16) 40%,
-      transparent 72%
-    );
-
-  filter: blur(12px);
-
-  z-index: -2;
-
-  animation:
-    photoGlow 5s ease-in-out infinite;
-}
-
 .hero-photo::before {
   content: "";
 
@@ -632,8 +593,7 @@ body.dark .btn-primary {
   background: #151722;
 
   box-shadow:
-    0 35px 90px rgba(0, 0, 0, 0.38),
-    0 0 70px rgba(37, 99, 235, 0.18);
+    0 35px 90px rgba(0, 0, 0, 0.38);
 
   transform: rotate(-2deg);
 
@@ -680,8 +640,7 @@ body.dark .btn-primary {
     translateY(-7px);
 
   box-shadow:
-    0 45px 110px rgba(0, 0, 0, 0.44),
-    0 0 90px rgba(37, 99, 235, 0.25);
+    0 45px 110px rgba(0, 0, 0, 0.44);
 }
 
 .hero-photo:hover .hero-photo-frame img {
@@ -713,95 +672,9 @@ body.dark .btn-primary {
   color: #67e8f9;
 }
 
-@keyframes photoGlow {
-  0%,
-  100% {
-    transform: scale(0.98);
-    opacity: 0.75;
-  }
-
-  50% {
-    transform: scale(1.04);
-    opacity: 1;
-  }
-}
-
-
 /* =========================================================
    07. MARQUEE
    ========================================================= */
-
-.marquee {
-  position: relative;
-
-  width: 100%;
-  overflow: hidden;
-
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-
-  background: var(--surface-soft);
-
-  white-space: nowrap;
-
-  padding: 17px 0;
-}
-
-.marquee-track {
-  display: flex;
-
-  width: max-content;
-
-  will-change: transform;
-
-  animation:
-    marqueeInfinite 22s linear infinite;
-}
-
-.marquee-group {
-  display: flex;
-  align-items: center;
-
-  flex: 0 0 auto;
-
-  font-size: 21px;
-
-  font-weight: 650;
-
-  letter-spacing: -0.02em;
-
-  gap: 34px;
-
-  padding-right: 34px;
-}
-
-.marquee-group span,
-.marquee-group i {
-  flex: 0 0 auto;
-}
-
-.marquee-group i {
-  font-style: normal;
-
-  color: var(--blue);
-
-  font-size: 18px;
-}
-
-@keyframes marqueeInfinite {
-  from {
-    transform: translate3d(0, 0, 0);
-  }
-
-  to {
-    transform: translate3d(-50%, 0, 0);
-  }
-}
-
-.marquee:hover .marquee-track {
-  animation-play-state: running;
-}
-
 
 /* =========================================================
    08. GENERAL SECTIONS
@@ -877,7 +750,7 @@ body.dark .btn-primary {
     );
 
   line-height: 0.94;
-  letter-spacing: -0.075em;
+  letter-spacing: -0.045em;
 }
 
 .about-grid h2 span,
@@ -1243,7 +1116,7 @@ body.dark .btn-primary {
     );
 
   line-height: 0.95;
-  letter-spacing: -0.065em;
+  letter-spacing: -0.045em;
 }
 
 .project:not(.project-large) h3 {
@@ -1454,12 +1327,8 @@ body.dark .btn-primary {
 
   overflow: hidden;
 
-  background:
-    radial-gradient(
-      circle at 15% 20%,
-      rgba(103, 232, 249, 0.22),
-      transparent 22%
-    ),
+  background-color: #1d4ed8;
+  background-image:
     linear-gradient(
       135deg,
       #2563eb 0%,
@@ -1526,7 +1395,7 @@ body.dark .btn-primary {
     );
 
   line-height: 0.86;
-  letter-spacing: -0.09em;
+  letter-spacing: -0.045em;
 }
 
 .contact-inner p {
@@ -1705,15 +1574,6 @@ body.dark .btn-primary {
     height: 300px;
   }
 
-  .marquee-group {
-    font-size: 19px;
-    gap: 30px;
-    padding-right: 30px;
-  }
-
-  .marquee-group i {
-    font-size: 17px;
-  }
 }
 
 
@@ -1850,19 +1710,6 @@ body.dark .btn-primary {
     row-gap: 35px;
   }
 
-  .marquee {
-    padding: 15px 0;
-  }
-
-  .marquee-group {
-    font-size: 17px;
-    gap: 27px;
-    padding-right: 27px;
-  }
-
-  .marquee-group i {
-    font-size: 15px;
-  }
 }
 
 
@@ -2018,12 +1865,6 @@ body.dark .btn-primary {
     transform: none;
   }
 
-  .hero-photo-glow {
-    width: 330px;
-    height: 330px;
-    max-width: 100%;
-  }
-
   .hero-photo-info {
     width: min(340px, 88vw);
 
@@ -2032,31 +1873,6 @@ body.dark .btn-primary {
 
 
   /* ---------- MARQUEE ---------- */
-
-  .marquee {
-    padding: 13px 0;
-  }
-
-  .marquee-track {
-    gap: 0;
-  }
-
-  .marquee-group {
-    font-size: 14px;
-
-    font-weight: 650;
-
-    letter-spacing: -0.01em;
-
-    gap: 22px;
-
-    padding-right: 22px;
-  }
-
-  .marquee-group i {
-    font-size: 13px;
-  }
-
 
   /* ---------- SECTIONS ---------- */
 
@@ -2373,19 +2189,6 @@ body.dark .btn-primary {
     font-size: 49px;
   }
 
-  .marquee {
-    padding: 12px 0;
-  }
-
-  .marquee-group {
-    font-size: 13px;
-    gap: 19px;
-    padding-right: 19px;
-  }
-
-  .marquee-group i {
-    font-size: 12px;
-  }
 }
 
 
@@ -2478,4 +2281,14 @@ body.dark .tag {
 .contact-section .section-label,
 .contact-section .contact-inner > p {
   color: #ffffff;
+}
+
+/* Brillo de contacto en su propia capa, por detrás del texto */
+.contact-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 15% 20%, rgba(103, 232, 249, 0.22), transparent 22%);
 }
