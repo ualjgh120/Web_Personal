@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261228g">
 </head>
 <body>
   <div class="progress" id="progress"></div>
@@ -118,7 +118,7 @@
             <p>
               Administrativo contable y consultor informático: contabilización de facturas de sociedades
               y autónomos en MsCONTA y apoyo en la gestión administrativa y fiscal. Digitalización del
-              despacho y automatización de tareas con IA (Claude Team), y gestión y creación de contenido
+              despacho y automatización de tareas con IA, y gestión y creación de contenido
               para sus redes sociales.
             </p>
           </div>
@@ -178,78 +178,52 @@
     <section class="section dark-section" id="proyectos">
       <div class="container">
         <div class="section-label">Proyectos destacados</div>
-        <div class="projects-grid">
-          <article class="project project-large reveal">
-            <div class="project-body">
-              <div class="project-meta">APLICACIÓN WEB, EN PRODUCCIÓN</div>
+        <div class="obras">
+          <article class="obra obra-principal reveal">
+            <img src="images/proyectos/menteactiva.webp" width="1760" height="1100" alt="Juego de memoria visual de MenteActiva con tres parejas encontradas" loading="lazy" decoding="async">
+            <div class="obra-texto">
               <h3>MenteActiva</h3>
-              <p>
-                Plataforma web de estimulación cognitiva para personas mayores, con juegos de memoria,
-                cálculo y seguimiento para cuidadores.
-              </p>
-              <div class="chips">
-                <span>React 18</span><span>TypeScript</span><span>Vite</span><span>Supabase</span><span>PostgreSQL</span>
-              </div>
-              <div class="project-note">Pruebas automatizadas, Vitest, Playwright, Vercel</div>
+              <p class="obra-tipo">Aplicación web en producción</p>
+              <p>Plataforma web de estimulación cognitiva para personas mayores, con juegos de memoria, cálculo y seguimiento para cuidadores.</p>
+              <ul class="obra-tec"><li>React 18</li><li>TypeScript</li><li>Vite</li><li>Supabase</li><li>PostgreSQL</li><li>Vitest</li><li>Playwright</li></ul>
             </div>
           </article>
-
-          <article class="project reveal delay-1">
-            <div class="project-body">
-              <div class="project-meta">TRANSFORMACIÓN DIGITAL</div>
-              <h3>APTI 2026</h3>
-              <p>Herramienta de autoevaluación de madurez digital desplegada en producción mediante GitHub Pages.</p>
-              <div class="chips"><span>Web</span><span>Evaluación</span><span>GitHub Pages</span></div>
-            </div>
-          </article>
-
-          <article class="project reveal delay-2">
-            <div class="project-body">
-              <div class="project-meta">SEGURIDAD, SGSI</div>
-              <h3>Seguridad para AA.PP.</h3>
-              <p>Diseño y documentación de un SGSI aplicado a una administración pública bajo ISO 27000 y RGPD.</p>
-              <div class="chips"><span>ISO 27000</span><span>RGPD</span><span>INCIBE</span></div>
-            </div>
-          </article>
-
-          <article class="project project-wide reveal">
-            <div class="project-body">
-              <div class="project-meta">WEB CORPORATIVA</div>
-              <h3>Suministros El Parque</h3>
-              <p>Diseño y desarrollo integral de la web corporativa de la empresa, desde la arquitectura hasta el despliegue.</p>
-              <div class="chips"><span>Diseño adaptable</span><span>Experiencia de usuario</span><span>SEO</span></div>
-            </div>
-          </article>
-
-          <article class="project project-wide reveal">
-            <div class="project-body">
-              <div class="project-meta">APP DE ESCRITORIO, MICROSOFT STORE</div>
+          <article class="obra reveal">
+            <img src="images/proyectos/cartero-facturas.webp" width="1500" height="938" alt="Cartero Facturas con cada PDF asignado a su cliente, con datos de ejemplo" loading="lazy" decoding="async">
+            <div class="obra-texto">
               <h3>Cartero Facturas</h3>
-              <p>
-                Aplicación para Windows y Mac que envía las facturas en PDF a cada cliente por correo,
-                reconociendo a quién corresponde cada una. Publicada en la Microsoft Store y con descarga gratuita.
-              </p>
-              <div class="chips"><span>Python</span><span>PySide6</span><span>SMTP</span><span>GitHub Actions</span><span>MSIX</span></div>
-              <div class="project-note">
-                <a class="project-link" href="https://ualjgh120.github.io/cartero-facturas/" target="_blank" rel="noopener">Ver la app</a>
-                <a class="project-link" href="https://apps.microsoft.com/detail/9NPJTJ3V436R" target="_blank" rel="noopener">Microsoft Store</a>
-              </div>
+              <p class="obra-tipo">App de escritorio, Microsoft Store</p>
+              <p>Aplicación para Windows y Mac que envía las facturas en PDF a cada cliente por correo, reconociendo a quién corresponde cada una. Descarga gratuita.</p>
+              <ul class="obra-tec"><li>Python</li><li>PySide6</li><li>SMTP</li><li>GitHub Actions</li><li>MSIX</li></ul>
+              <p class="obra-enlaces"><a href="https://ualjgh120.github.io/cartero-facturas/" target="_blank" rel="noopener">Ver la app</a><a href="https://apps.microsoft.com/detail/9NPJTJ3V436R" target="_blank" rel="noopener">Microsoft Store</a></p>
             </div>
           </article>
-
-          <article class="project project-wide reveal">
-            <div class="project-body">
-              <div class="project-meta">APP WEB INSTALABLE, EN USO EN UN TALLER</div>
+          <article class="obra reveal">
+            <img src="images/proyectos/calculadora-rejas.webp" width="1760" height="1100" alt="Plano acotado de una reja y resumen del material necesario" loading="lazy" decoding="async">
+            <div class="obra-texto">
               <h3>Calculadora de rejas y puertas</h3>
-              <p>
-                Calcula el corte a inglete de rejas y puertas metálicas, genera el plan de corte con las
-                barras necesarias y el sobrante aprovechable, y exporta el presupuesto en PDF. La usa a diario
-                un taller de cerrajería y funciona sin conexión.
-              </p>
-              <div class="chips"><span>PWA</span><span>JavaScript</span><span>Optimización de corte</span><span>PDF</span></div>
-              <div class="project-note">
-                <a class="project-link" href="mailto:jghdesweb@gmail.com?subject=Demostraci%C3%B3n%20de%20la%20calculadora%20de%20rejas%20y%20puertas">Pedir una demostración</a>
-              </div>
+              <p class="obra-tipo">App web en uso en un taller</p>
+              <p>Calcula los cortes a inglete de rejas y puertas, el plan de barras con su sobrante y el presupuesto en PDF. La usa a diario un taller de cerrajería y funciona sin conexión.</p>
+              <ul class="obra-tec"><li>PWA</li><li>JavaScript</li><li>Optimización de corte</li></ul>
+              <p class="obra-enlaces"><a href="mailto:jghdesweb@gmail.com?subject=Demostraci%C3%B3n%20de%20la%20calculadora%20de%20rejas%20y%20puertas">Pedir una demostración</a></p>
+            </div>
+          </article>
+          <article class="obra reveal">
+            <img src="images/proyectos/suministros-el-parque.webp?v=2" width="1760" height="1100" alt="Portada de la web de Suministros El Parque: material para la construcción de invernaderos" loading="lazy" decoding="async">
+            <div class="obra-texto">
+              <h3>Suministros El Parque</h3>
+              <p class="obra-tipo">Web corporativa</p>
+              <p>Diseño y desarrollo integral de la web corporativa de la empresa, desde la arquitectura hasta el despliegue.</p>
+              <ul class="obra-tec"><li>Diseño adaptable</li><li>Experiencia de usuario</li><li>SEO</li></ul>
+            </div>
+          </article>
+          <article class="obra reveal">
+            <img src="images/proyectos/apti-2026.webp" width="1760" height="1100" alt="Pregunta de la evaluación APTI 2026 con una respuesta marcada" loading="lazy" decoding="async">
+            <div class="obra-texto">
+              <h3>APTI 2026</h3>
+              <p class="obra-tipo">Transformación digital</p>
+              <p>Herramienta de autoevaluación de madurez digital: 25 preguntas en 5 áreas y un resumen final para descargar.</p>
+              <ul class="obra-tec"><li>Desarrollo web</li><li>GitHub Pages</li></ul>
             </div>
           </article>
         </div>
@@ -321,16 +295,16 @@
     </section>
 
     <section class="section contact-section" id="contacto">
-      <div class="container contact-inner">
-        <div class="section-label">Contacto</div>
+      <div class="container contacto">
         <h2>¿Hablamos?</h2>
-        <p>Para ofertas de empleo, escríbeme a mi correo personal. Para proyectos y encargos (webs, aplicaciones a medida o automatización con IA), al correo de proyectos.</p>
-        <a class="contact-email" href="mailto:juangonzalezharo@gmail.com">juangonzalezharo@gmail.com</a>
-        <a class="contact-email" href="mailto:jghdesweb@gmail.com">jghdesweb@gmail.com</a>
-        <div class="contact-meta">
-          <span>Almería, España</span>
-          <a href="tel:+34606166185">+34 606 16 61 85</a>
+        <p>Disponible para ofertas de empleo y para proyectos: webs, aplicaciones a medida o automatización con IA.</p>
+        <div class="contacto-redes">
+          <a class="contacto-boton" href="mailto:juangonzalezharo@gmail.com"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Escríbeme</a>
+          <a href="https://wa.me/34606166185" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></a>
+          <a href="https://www.linkedin.com/in/juan-gonzalez-haro/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="https://github.com/ualjgh120" aria-label="GitHub" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>
         </div>
+        <p class="contacto-datos">Empleo: <a href="mailto:juangonzalezharo@gmail.com">juangonzalezharo@gmail.com</a><br>Proyectos: <a href="mailto:jghdesweb@gmail.com">jghdesweb@gmail.com</a><br>Teléfono: <a href="tel:+34606166185">606 16 61 85</a></p>
       </div>
     </section>
   </main>
